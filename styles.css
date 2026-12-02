@@ -600,10 +600,29 @@ a {
 }
 
 .project-description {
-  margin: 12px 0 25px;
+  margin: 12px 0 16px;
   color: #55555a;
   font-size: 0.91rem;
   line-height: 1.65;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.project-tech li {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--accent-solid);
+  color: var(--text);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
 .project-github {
@@ -668,6 +687,9 @@ a {
   background: #f1eff6;
 }
 
+.press-image--portrait img {
+  object-position: 50% 30%; /* keep the head in frame when cropping to 16:9 */
+}
 .press-image--sticker {
   border-image: none;
 }
